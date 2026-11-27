@@ -89,7 +89,7 @@ export default function Footer({ onNavigate }) {
       {/* Giant Typography Brand Banner */}
       <div className="footer-banner-wrap">
        <img
-  src="/images/paul-michel-banner.svg"
+  src={`${import.meta.env.BASE_URL}images/paul-michel-banner.svg`}
   alt="Ajinas"
   className="footer-banner-svg"
   loading="lazy"

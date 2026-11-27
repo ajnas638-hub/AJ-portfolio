@@ -199,7 +199,7 @@ export default function HeroTitleLiquid() {
     const texture = gl.createTexture();
     const image = new Image();
     image.crossOrigin = 'anonymous';
-    image.src = '/images/paul-michel-banner.svg';
+    image.src = `${import.meta.env.BASE_URL}images/paul-michel-banner.svg`;
 
     let textureLoaded = false;
     image.onload = () => {
@@ -503,12 +503,12 @@ export default function HeroTitleLiquid() {
   return (
     <div ref={containerRef} className="hero-liquid-title-container">
       {/* Crisp vector fallback / baseline image */}
-      <img
-        src="/images/paul-michel-banner.svg"
-        alt="Ajinas AP"
-        className="hero-liquid-fallback"
-        style={{ opacity: webGlReady ? 0 : 1 }}
-      />
+    <img
+  src={`${import.meta.env.BASE_URL}images/paul-michel-banner.svg`}
+  alt="Ajinas"
+  className="hero-liquid-fallback"
+  style={{ opacity: webGlReady ? 0 : 1 }}
+/>
       {/* Interactive WebGL Ripple Canvas */}
       <canvas
         ref={canvasRef}
