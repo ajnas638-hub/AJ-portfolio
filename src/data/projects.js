@@ -1,17 +1,20 @@
-// ==========================================
-// 1. PROJECTS LIST
-// To change project images or details:
-// - Place new images in: /public/images/
-// - Update the 'image' (card cover) and 'gallery' (detail page mockups) paths below.
-// ==========================================
 
+// ==========================================
+// 1. IMAGE PATH HELPER
+// ==========================================
+const assetPath = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
+// ==========================================
+// 2. PROJECTS LIST
+// ==========================================
 export const projects = [
   {
     id: 1,
     slug: 'lored',
     title: "lore'D",
     tags: ['UI/UX Design', 'WordPress Development'],
-    image: '/images/lored-cover.jpg',
+    image: assetPath('/images/lored-cover.jpg'),
     year: '2026',
     client: "lore'D",
     overview:
@@ -26,9 +29,9 @@ export const projects = [
       'Responsive Design'
     ],
     gallery: [
-      '/images/lored-cover.jpg',
-      '/images/lored-1.jpg',
-      '/images/lored-2.jpg'
+      assetPath('/images/lored-cover.jpg'),
+      assetPath('/images/lored-1.jpg'),
+      assetPath('/images/lored-2.jpg')
     ],
     liveUrl: ''
   },
@@ -37,7 +40,7 @@ export const projects = [
     slug: 'vansale',
     title: 'VanSale',
     tags: ['Mobile App Design', 'B2B', 'Product Design'],
-    image: '/images/vansale-cover.jpg',
+    image: assetPath('/images/vansale-cover.jpg'),
     year: '2025',
     client: 'VanSale',
     overview:
@@ -53,9 +56,9 @@ export const projects = [
       'Prototyping'
     ],
     gallery: [
-      '/images/vansale-cover.jpg',
-      '/images/vansale-1.jpg',
-      '/images/vansale-2.jpg'
+      assetPath('/images/vansale-cover.jpg'),
+      assetPath('/images/vansale-1.jpg'),
+      assetPath('/images/vansale-2.jpg')
     ],
     liveUrl: ''
   },
@@ -64,7 +67,7 @@ export const projects = [
     slug: 'pharmacon',
     title: 'Pharmacon',
     tags: ['Website Design', 'WordPress', 'E-commerce'],
-    image: '/images/pharmacon-cover.jpg',
+    image: assetPath('/images/pharmacon-cover.jpg'),
     year: '2026',
     client: 'Pharmacon',
     overview:
@@ -79,9 +82,9 @@ export const projects = [
       'Responsive Design'
     ],
     gallery: [
-      '/images/pharmacon-cover.jpg',
-      '/images/pharmacon-1.jpg',
-      '/images/pharmacon-2.jpg'
+      assetPath('/images/pharmacon-cover.jpg'),
+      assetPath('/images/pharmacon-1.jpg'),
+      assetPath('/images/pharmacon-2.jpg')
     ],
     liveUrl: ''
   },
@@ -90,7 +93,7 @@ export const projects = [
     slug: 'chikeys',
     title: 'Chikeys',
     tags: ['Mobile App Design', 'Food & Beverage', 'UI/UX'],
-    image: '/images/chikeys-cover.jpg',
+    image: assetPath('/images/chikeys-cover.jpg'),
     year: '2025',
     client: 'Chikeys',
     overview:
@@ -106,9 +109,9 @@ export const projects = [
       'Interaction Design'
     ],
     gallery: [
-      '/images/chikeys-cover.jpg',
-      '/images/chikeys-1.jpg',
-      '/images/chikeys-2.jpg'
+      assetPath('/images/chikeys-cover.jpg'),
+      assetPath('/images/chikeys-1.jpg'),
+      assetPath('/images/chikeys-2.jpg')
     ],
     liveUrl: ''
   },
@@ -117,7 +120,7 @@ export const projects = [
     slug: 'saree-frames',
     title: 'Saree Frames',
     tags: ['Website Design', 'WordPress', 'E-commerce'],
-    image: '/images/saree-frames-cover.jpg',
+    image: assetPath('/images/saree-frames-cover.jpg'),
     year: '2026',
     client: 'Saree Frames',
     overview:
@@ -132,9 +135,9 @@ export const projects = [
       'Responsive Design'
     ],
     gallery: [
-      '/images/saree-frames-cover.jpg',
-      '/images/saree-frames-1.jpg',
-      '/images/saree-frames-2.jpg'
+      assetPath('/images/saree-frames-cover.jpg'),
+      assetPath('/images/saree-frames-1.jpg'),
+      assetPath('/images/saree-frames-2.jpg')
     ],
     liveUrl: ''
   },
@@ -143,7 +146,7 @@ export const projects = [
     slug: 'dr-damodharans-eye-care',
     title: "Dr. Damodharan's Eye Care Clinic",
     tags: ['Website Design', 'Healthcare', 'WordPress'],
-    image: '/images/dr-damodharan-cover.jpg',
+    image: assetPath('/images/dr-damodharan-cover.jpg'),
     year: '2026',
     client: "Dr. Damodharan's Eye Care Clinic",
     overview:
@@ -158,53 +161,73 @@ export const projects = [
       'SEO Structure'
     ],
     gallery: [
-      '/images/dr-damodharan-cover.jpg',
-      '/images/dr-damodharan-1.jpg',
-      '/images/dr-damodharan-2.jpg'
+      assetPath('/images/dr-damodharan-cover.jpg'),
+      assetPath('/images/dr-damodharan-1.jpg'),
+      assetPath('/images/dr-damodharan-2.jpg')
     ],
     liveUrl: ''
   }
 ];
 
 // ==========================================
-// 2. 3D CYLINDER / SLIDESHOW IMAGES (Work Page Hero)
+// 3. 3D CYLINDER / SLIDESHOW IMAGES
 // ==========================================
 export const cylinderSlides = [
-  { id: 1, image: '/images/slide-1.jpg', title: 'Editorial 01' },
-  { id: 2, image: '/images/slide-2.jpg', title: 'Texture 02' },
-  { id: 3, image: '/images/slide-3.jpg', title: 'Structure 03' },
-  { id: 4, image: '/images/slide-4.jpg', title: 'Chroma 04' },
-  { id: 5, image: '/images/slide-5.jpg', title: 'Atmosphere 05' },
-  { id: 6, image: '/images/slide-6.jpg', title: 'Perspective 06' },
-  { id: 7, image: '/images/slide-7.jpg', title: 'Typography 07' },
-  { id: 8, image: '/images/slide-8.jpg', title: 'Mono 08' },
-  { id: 9, image: '/images/slide-9.jpg', title: 'Form 09' },
-  { id: 10, image: '/images/slide-10.jpg', title: 'Motion 10' }
+  { id: 1, image: assetPath('/images/slide-1.jpg'), title: 'Editorial 01' },
+  { id: 2, image: assetPath('/images/slide-2.jpg'), title: 'Texture 02' },
+  { id: 3, image: assetPath('/images/slide-3.jpg'), title: 'Structure 03' },
+  { id: 4, image: assetPath('/images/slide-4.jpg'), title: 'Chroma 04' },
+  { id: 5, image: assetPath('/images/slide-5.jpg'), title: 'Atmosphere 05' },
+  { id: 6, image: assetPath('/images/slide-6.jpg'), title: 'Perspective 06' },
+  { id: 7, image: assetPath('/images/slide-7.jpg'), title: 'Typography 07' },
+  { id: 8, image: assetPath('/images/slide-8.jpg'), title: 'Mono 08' },
+  { id: 9, image: assetPath('/images/slide-9.jpg'), title: 'Form 09' },
+  { id: 10, image: assetPath('/images/slide-10.jpg'), title: 'Motion 10' }
 ];
 
 // ==========================================
-// 3. ABOUT PAGE IMAGES
+// 4. ABOUT PAGE IMAGES
 // ==========================================
 export const aboutImages = {
-  portrait: '/images/about-portrait-1.jpg', // Top right portrait next to bio
-  fullwidth: '/images/about-portrait-2.jpg' // Bottom studio full-width landscape
+  portrait: assetPath('/images/about-portrait-1.jpg'),
+  fullwidth: assetPath('/images/about-portrait-2.jpg')
 };
 
 // ==========================================
-// 4. EXPERIENCE & SERVICES
+// 5. EXPERIENCE & SERVICES
 // ==========================================
 export const experienceData = [
-  { period: 'Dec 2025 — Present', role: 'UI UX Designer & WordPress Developer', company: 'loreD', location: 'Kannur, Kerala' },
-  { period: 'Apr 2025 — Dec 2025', role: 'UI UX Designer', company: 'Infonode Technologies', location: 'Kannur, Kerala' },
-  { period: 'Apr 2024 — Apr 2025', role: 'Junior UI UX Designer', company: 'Kiwisoft Solutions', location: 'Kannur, Kerala' },
-  { period: 'Jan 2024 — Mar 2024', role: 'UI UX Design Intern', company: 'Kiwisoft Solutions', location: 'Kannur, Kerala' },
+  {
+    period: 'Dec 2025 — Present',
+    role: 'UI UX Designer & WordPress Developer',
+    company: 'loreD',
+    location: 'Kannur, Kerala'
+  },
+  {
+    period: 'Apr 2025 — Dec 2025',
+    role: 'UI UX Designer',
+    company: 'Infonode Technologies',
+    location: 'Kannur, Kerala'
+  },
+  {
+    period: 'Apr 2024 — Apr 2025',
+    role: 'Junior UI UX Designer',
+    company: 'Kiwisoft Solutions',
+    location: 'Kannur, Kerala'
+  },
+  {
+    period: 'Jan 2024 — Mar 2024',
+    role: 'UI UX Design Intern',
+    company: 'Kiwisoft Solutions',
+    location: 'Kannur, Kerala'
+  }
 ];
 
 export const servicesList = [
   'Product Design',
   'UX UI Design',
   'WordPress Development',
-  'User Research',
+  'User Research'
 ];
 
 export const industriesList = [
