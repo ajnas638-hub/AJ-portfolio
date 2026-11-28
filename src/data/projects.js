@@ -225,9 +225,11 @@ export const experienceData = [
 
 export const servicesList = [
   'Product Design',
-  'UX UI Design',
+  'UI UX Design',
+  'User Research',
+  'Wireframing & Prototyping',
+  'Responsive Web Design',
   'WordPress Development',
-  'User Research'
 ];
 
 export const industriesList = [

@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import HeroTitleLiquid from '../components/HeroTitleLiquid';
@@ -34,9 +35,9 @@ export default function HomePage({ onSelectProject, onNavigate }) {
               transition={{ duration: 0.8, ease: [0.12, 0.23, 0.5, 1], delay: 0.15 }}
             >
               <p className="hero-text">
-                <span className="highlight">UI UX Designer</span> &{' '}
-                <span className="highlight">WordPress Developer</span> currently based in{' '}
-                <span className="highlight">Kannur, Kerala</span>.
+                I'm a <span className="highlight">Product Designer</span> &{' '}
+                <span className="highlight">UI/UX Designer</span> based in{' '}
+                <span className="highlight">Kerala, India</span>.
               </p>
             </motion.div>
 
@@ -47,9 +48,9 @@ export default function HomePage({ onSelectProject, onNavigate }) {
               transition={{ duration: 0.8, ease: [0.12, 0.23, 0.5, 1], delay: 0.25 }}
             >
               <p className="hero-text">
-                I design <span className="highlight">strategic</span> digital experiences
-                that turn <span className="highlight">attention</span> into{' '}
-                <span className="highlight">action</span>.
+                I turn <span className="highlight">complex problems</span> into
+                intuitive digital experiences through thoughtful design,
+                experimentation, and curiosity.
               </p>
             </motion.div>
           </div>
@@ -81,16 +82,18 @@ export default function HomePage({ onSelectProject, onNavigate }) {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.7, ease: [0.12, 0.23, 0.5, 1] }}
             >
-              <h2 className="about-title">About me</h2>
+              <h2 className="about-title">A little about me</h2>
               <p className="about-lead">
-                I&rsquo;m a Product Designer with 3 years of experience making digital
-  experiences easier to use and harder to forget. From mapping user
-  journeys and untangling complex workflows to designing interfaces
-  and building websites with WordPress, I enjoy taking ideas from
-  rough sketches to real products. I also experiment with AI tools
-  like ChatGPT, Claude, Lovable, Replit, v0, and Bolt to research,
-  brainstorm, explore ideas, and prototype faster. Good design,
-  smart workflows, and fewer unnecessary clicks. That's the goal.
+                I'm Ajinas, a Product Designer and UI/UX Designer with 3 years
+                of experience shaping digital experiences across mobile apps,
+                websites, and complex product workflows. I enjoy getting into
+                the details — understanding how people think, figuring out
+                where things get complicated, and designing experiences that
+                feel simple without sacrificing functionality. Alongside
+                design, I also build websites with WordPress, bringing ideas
+                from Figma to live experiences. Always curious, occasionally
+                obsessed with details, and never quite done exploring better
+                ways to design.
               </p>
             </motion.div>
 
@@ -102,7 +105,7 @@ export default function HomePage({ onSelectProject, onNavigate }) {
               transition={{ duration: 0.7, ease: [0.12, 0.23, 0.5, 1], delay: 0.15 }}
             >
               <div>
-                <h2 className="about-title">Services</h2>
+                <h2 className="about-title">What I do</h2>
                 <ul className="about-list">
                   {servicesList.map((service, idx) => (
                     <li key={idx} className="about-list-item">
@@ -128,7 +131,18 @@ export default function HomePage({ onSelectProject, onNavigate }) {
           {/* 3D Interactive Text Ring */}
           <div className="clients-3d-wrap">
             <TextRing3D
-              texts={['THINK', 'EXPLORE', 'DESIGN', 'BUILD', 'EXPERIMENT', 'ITERATE', 'SIMPLIFY', 'CREATE']}
+              texts={[
+                'THINK',
+                'RESEARCH',
+                'EXPLORE',
+                'DESIGN',
+                'PROTOTYPE',
+                'TEST',
+                'ITERATE',
+                'SIMPLIFY',
+                'CREATE',
+                'REFINE'
+              ]}
               tilt={15}
               depthTilt={-2}
               rotations={1.2}
