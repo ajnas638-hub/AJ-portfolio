@@ -1,13 +1,7 @@
 
-// ==========================================
-// 1. IMAGE PATH HELPER
-// ==========================================
 const assetPath = (path) =>
   `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
-// ==========================================
-// 2. PROJECTS LIST
-// ==========================================
 export const projects = [
   {
     id: 1,
@@ -34,7 +28,7 @@ export const projects = [
       assetPath('/images/lored-1.jpg'),
       assetPath('/images/lored-2.jpg')
     ],
-    liveUrl: ''
+    liveUrl: 'https://loredigital.in/'
   },
   {
     id: 2,
@@ -91,7 +85,7 @@ export const projects = [
       assetPath('/images/pharmacon-1.jpg'),
       assetPath('/images/pharmacon-2.jpg')
     ],
-    liveUrl: ''
+    liveUrl: 'https://pharmaconremedies.com/'
   },
   {
     id: 4,
@@ -146,7 +140,7 @@ export const projects = [
       assetPath('/images/saree-frames-1.jpg'),
       assetPath('/images/saree-frames-2.jpg')
     ],
-    liveUrl: ''
+    liveUrl: 'https://sareeframes.com/'
   },
   {
     id: 6,
@@ -173,13 +167,11 @@ export const projects = [
       assetPath('/images/dr-damodharan-1.jpg'),
       assetPath('/images/dr-damodharan-2.jpg')
     ],
-    liveUrl: ''
+    liveUrl: 'https://drdamodaranseyehospital.com/'
   }
 ];
 
-// ==========================================
-// 3. 3D CYLINDER / SLIDESHOW IMAGES
-// ==========================================
+// 3D CYLINDER / SLIDESHOW IMAGES
 export const cylinderSlides = [
   { id: 1, image: assetPath('/images/slide-1.jpg'), title: 'Editorial 01' },
   { id: 2, image: assetPath('/images/slide-2.jpg'), title: 'Texture 02' },
@@ -193,17 +185,13 @@ export const cylinderSlides = [
   { id: 10, image: assetPath('/images/slide-10.jpg'), title: 'Motion 10' }
 ];
 
-// ==========================================
-// 4. ABOUT PAGE IMAGES
-// ==========================================
+// ABOUT PAGE IMAGES
 export const aboutImages = {
   portrait: assetPath('/images/about-portrait-1.jpg'),
   fullwidth: assetPath('/images/about-portrait-2.jpg')
 };
 
-// ==========================================
-// 5. EXPERIENCE & SERVICES
-// ==========================================
+// EXPERIENCE & SERVICES
 export const experienceData = [
   {
     period: 'Dec 2025 — Present',

@@ -43,6 +43,7 @@ export default function ProjectDetailPage({
 
         {/* Project Meta Bar */}
         <div className="detail-meta-grid">
+          {/* Overview */}
           <div className="detail-meta-item">
             <h4>Overview</h4>
             <p>{project.overview}</p>
@@ -82,23 +83,10 @@ export default function ProjectDetailPage({
             )}
           </div>
 
+          {/* Client */}
           <div className="detail-meta-item">
             <h4>Client</h4>
             <p>{project.client}</p>
-          </div>
-
-          <div className="detail-meta-item">
-            <h4>Services</h4>
-            <p>
-              {project.services
-                ? project.services.join(' / ')
-                : project.tags.join(' / ')}
-            </p>
-          </div>
-
-          <div className="detail-meta-item">
-            <h4>Year</h4>
-            <p>{project.year}</p>
 
             {project.liveUrl && (
               <a
@@ -112,9 +100,25 @@ export default function ProjectDetailPage({
                   color: 'var(--color-dark)'
                 }}
               >
-                View online <ArrowUpRight size={13} />
+                Visit Website <ArrowUpRight size={13} />
               </a>
             )}
+          </div>
+
+          {/* Services */}
+          <div className="detail-meta-item">
+            <h4>Services</h4>
+            <p>
+              {project.services
+                ? project.services.join(' / ')
+                : project.tags.join(' / ')}
+            </p>
+          </div>
+
+          {/* Year */}
+          <div className="detail-meta-item">
+            <h4>Year</h4>
+            <p>{project.year}</p>
           </div>
         </div>
       </div>
