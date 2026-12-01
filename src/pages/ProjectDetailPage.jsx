@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
@@ -45,10 +46,39 @@ export default function ProjectDetailPage({
           <div className="detail-meta-item">
             <h4>Overview</h4>
             <p>{project.overview}</p>
+
             {project.extended && (
-              <p style={{ marginTop: '16px', color: 'var(--color-gray)', fontSize: '15px' }}>
+              <p
+                style={{
+                  marginTop: '16px',
+                  color: 'var(--color-gray)',
+                  fontSize: '15px'
+                }}
+              >
                 {project.extended}
               </p>
+            )}
+
+            {project.behanceUrl && (
+              <motion.a
+                href={project.behanceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="case-study-btn"
+                whileHover={{ y: -3, scale: 1.02 }}
+                whileTap={{ scale: 0.97 }}
+                transition={{
+                  type: 'spring',
+                  stiffness: 400,
+                  damping: 20
+                }}
+                aria-label={`View ${project.title} full case study on Behance`}
+              >
+                <span>View Full Case Study</span>
+                <span className="case-study-arrow">
+                  <ArrowUpRight size={17} />
+                </span>
+              </motion.a>
             )}
           </div>
 
@@ -60,20 +90,27 @@ export default function ProjectDetailPage({
           <div className="detail-meta-item">
             <h4>Services</h4>
             <p>
-              {project.services ? project.services.join(' / ') : project.tags.join(' / ')}
+              {project.services
+                ? project.services.join(' / ')
+                : project.tags.join(' / ')}
             </p>
           </div>
 
           <div className="detail-meta-item">
             <h4>Year</h4>
             <p>{project.year}</p>
+
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="read-bio-btn"
-                style={{ marginTop: '20px', display: 'inline-flex', color: 'var(--color-dark)' }}
+                style={{
+                  marginTop: '20px',
+                  display: 'inline-flex',
+                  color: 'var(--color-dark)'
+                }}
               >
                 View online <ArrowUpRight size={13} />
               </a>
@@ -92,7 +129,10 @@ export default function ProjectDetailPage({
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.7, ease: [0.12, 0.23, 0.5, 1] }}
+              transition={{
+                duration: 0.7,
+                ease: [0.12, 0.23, 0.5, 1]
+              }}
             >
               <ViewportImage
                 src={imgSrc}
@@ -105,10 +145,17 @@ export default function ProjectDetailPage({
       </div>
 
       {/* More Projects Section */}
-      <section style={{ maxWidth: 'var(--site-max-width)', margin: '0 auto 80px', padding: '0 var(--section-pad-x)' }}>
+      <section
+        style={{
+          maxWidth: 'var(--site-max-width)',
+          margin: '0 auto 80px',
+          padding: '0 var(--section-pad-x)'
+        }}
+      >
         <h2 className="about-title" style={{ marginBottom: '32px' }}>
           More Projects
         </h2>
+
         <div className="projects-grid">
           {otherProjects.map((p) => (
             <ProjectCard

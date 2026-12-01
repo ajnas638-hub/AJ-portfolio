@@ -13,17 +13,18 @@ export const projects = [
     id: 1,
     slug: 'lored',
     title: "lore'D",
-    tags: ['UI/UX Design', 'WordPress Development'],
+    tags: ['UI/UX Design', 'Website Design', 'WordPress'],
     image: assetPath('/images/lored-cover.jpg'),
     year: '2026',
     client: "lore'D",
     overview:
-      'A corporate website designed to give an IT services company a clearer digital presence, communicate its capabilities, and turn visitors into potential clients.',
+      'A digital presence for an IT services company, designed to communicate its capabilities, make its services easier to explore, and create a clearer path for potential clients.',
     extended:
-      'I handled the project from design to development, creating the website interface in Figma and bringing it to life using WordPress, Elementor, and Astra. The focus was on presenting services clearly, building a consistent visual experience, and making the website responsive across devices.',
+      "I worked across the design and development of lore'D's corporate website, translating the company's services and brand direction into a structured digital experience. I designed the interface in Figma and brought it to life using WordPress, Elementor, and Astra. My focus was on information hierarchy, intuitive navigation, consistent visual design, and responsive layouts across devices.",
     services: [
-      'UI/UX Design',
+      'UI UX Design',
       'Website Design',
+      'Information Architecture',
       'WordPress Development',
       'Elementor',
       'Responsive Design'
@@ -39,45 +40,49 @@ export const projects = [
     id: 2,
     slug: 'vansale',
     title: 'VanSale',
-    tags: ['Mobile App Design', 'B2B', 'Product Design'],
+    tags: ['Product Design', 'Mobile App', 'B2B'],
     image: assetPath('/images/vansale-cover.jpg'),
     year: '2025',
     client: 'VanSale',
     overview:
-      'A business and field-sales management app designed to simplify van sales, distribution, inventory, and daily sales operations.',
+      'A field-sales and distribution management product designed to bring sales operations, inventory, customer management, and route planning into one connected mobile experience.',
     extended:
-      'I designed 40+ mobile app screens covering company and salesperson workflows. The experience included onboarding, dashboards, customer management, route assignment, product search, inventory, billing, invoicing, payments, expense tracking, and sales reports. I also designed reusable components, empty states, and bottom sheets to keep complex workflows consistent and easy to navigate.',
+      'I designed 40+ mobile app screens across company and salesperson workflows. The product covered onboarding, dashboards, customer management, route assignment, product discovery, inventory, billing, invoicing, payments, expense tracking, and sales reports. I worked on user flows and interface patterns for complex operational tasks, including reusable components, bottom sheets, and empty states. The challenge was to make a feature-rich business tool feel structured, practical, and easy to navigate in day-to-day use.',
     services: [
       'Product Design',
       'Mobile App Design',
-      'User Research',
       'User Flows',
+      'Information Architecture',
       'Wireframing',
-      'Prototyping'
+      'Prototyping',
+      'Design Systems'
     ],
     gallery: [
       assetPath('/images/vansale-cover.jpg'),
       assetPath('/images/vansale-1.jpg'),
       assetPath('/images/vansale-2.jpg')
     ],
-    liveUrl: ''
+    liveUrl: '',
+    behanceUrl: 'https://www.behance.net/gallery/237312677/Vansales-App-UI-UX-Case-study'
   },
   {
     id: 3,
     slug: 'pharmacon',
     title: 'Pharmacon',
-    tags: ['Website Design', 'WordPress', 'E-commerce'],
+    tags: ['E-commerce UX', 'Website Design', 'WordPress'],
     image: assetPath('/images/pharmacon-cover.jpg'),
     year: '2026',
     client: 'Pharmacon',
     overview:
-      'An Ayurvedic healthcare e-commerce website designed to make product discovery and online shopping straightforward.',
+      'An Ayurvedic healthcare e-commerce website designed to make browsing products, exploring categories, and shopping online more straightforward.',
     extended:
-      'I designed and developed the responsive website using Figma, WordPress, WooCommerce, and Elementor. The work focused on product discovery, category navigation, and a clear shopping experience, alongside SEO-friendly structure and technical optimisation.',
+      'I worked on the website design and development, using Figma to shape the interface before implementing it with WordPress, WooCommerce, and Elementor. The experience focused on clear product presentation, intuitive category navigation, and a more organised shopping journey. I also worked on responsive layouts and the website structure to support usability across desktop and mobile devices.',
     services: [
-      'UI/UX Design',
+      'UI UX Design',
       'E-commerce Design',
-      'WordPress Development',
+      'Product Discovery',
+      'Website Development',
+      'WordPress',
       'WooCommerce',
       'Responsive Design'
     ],
@@ -92,14 +97,14 @@ export const projects = [
     id: 4,
     slug: 'chikeys',
     title: 'Chikeys',
-    tags: ['Mobile App Design', 'Food & Beverage', 'UI/UX'],
+    tags: ['Product Design', 'Mobile App', 'Food & Beverage'],
     image: assetPath('/images/chikeys-cover.jpg'),
     year: '2025',
     client: 'Chikeys',
     overview:
-      'A food-ordering mobile app designed to make browsing menus, choosing meals, and placing orders feel effortless.',
+      'A food-ordering mobile app designed to help customers discover menu items, select a pickup or delivery option, and complete orders with less friction.',
     extended:
-      'I designed 25+ mobile screens covering food discovery, menu browsing, cart management, and checkout. I focused on mobile-first navigation and clear ordering flows, while designing empty and error states to keep the experience understandable when things do not go as planned.',
+      'I designed 25+ mobile app screens covering branch selection, menu browsing, product details, cart management, and checkout. The work focused on creating a straightforward ordering journey, with clear navigation and consistent interaction patterns. I also considered empty and error states to make the experience easier to understand when users encounter unexpected situations.',
     services: [
       'Product Design',
       'Mobile App Design',
@@ -113,22 +118,24 @@ export const projects = [
       assetPath('/images/chikeys-1.jpg'),
       assetPath('/images/chikeys-2.jpg')
     ],
-    liveUrl: ''
+    liveUrl: '',
+    behanceUrl: 'https://www.behance.net/gallery/233193713/Online-food-ordering-app-Client-Project'
   },
   {
     id: 5,
     slug: 'saree-frames',
     title: 'Saree Frames',
-    tags: ['Website Design', 'WordPress', 'E-commerce'],
+    tags: ['E-commerce UX', 'Website Design', 'WordPress'],
     image: assetPath('/images/saree-frames-cover.jpg'),
     year: '2026',
     client: 'Saree Frames',
     overview:
-      'A boutique e-commerce website designed to bring product discovery and online shopping together in a clean, mobile-first experience.',
+      'A boutique fashion e-commerce website designed to showcase products through a clean visual experience and make online browsing and shopping straightforward.',
     extended:
-      'I worked on the UI/UX design and WordPress development of the website, building a responsive WooCommerce store with a focus on product browsing, clear navigation, and a smooth shopping experience across screen sizes.',
+      'I worked on the UI UX design and WordPress development of the website, building a responsive WooCommerce experience. The design focused on product presentation, intuitive browsing, clear navigation, and a consistent shopping experience across screen sizes. I used WordPress, Elementor, and WooCommerce to bring the interface from design into a working website.',
     services: [
-      'UI/UX Design',
+      'UI UX Design',
+      'E-commerce Design',
       'Website Design',
       'WordPress Development',
       'WooCommerce',
@@ -145,17 +152,18 @@ export const projects = [
     id: 6,
     slug: 'dr-damodharans-eye-care',
     title: "Dr. Damodharan's Eye Care Clinic",
-    tags: ['Website Design', 'Healthcare', 'WordPress'],
+    tags: ['Healthcare UX', 'Website Design', 'WordPress'],
     image: assetPath('/images/dr-damodharan-cover.jpg'),
     year: '2026',
     client: "Dr. Damodharan's Eye Care Clinic",
     overview:
-      'A healthcare website designed to help patients find essential clinic information through a clear, accessible, and responsive interface.',
+      'A healthcare website designed to make clinic information easier to find through a clear, accessible, and responsive digital experience.',
     extended:
-      'I worked on the website design and WordPress implementation, focusing on patient-friendly navigation, responsive layouts, and an SEO-friendly structure. The goal was to make important information easier to find across desktop and mobile devices.',
+      "I worked on the website's interface and WordPress implementation, focusing on patient-friendly navigation and a clear content structure. The design aimed to make essential clinic information easier to access while maintaining consistency across desktop and mobile layouts. I also worked on the responsive implementation and SEO-friendly website structure.",
     services: [
-      'UI/UX Design',
-      'Website Design',
+      'UI UX Design',
+      'Healthcare Website Design',
+      'Information Architecture',
       'WordPress Development',
       'Responsive Design',
       'SEO Structure'
@@ -200,7 +208,7 @@ export const experienceData = [
   {
     period: 'Dec 2025 — Present',
     role: 'UI UX Designer & WordPress Developer',
-    company: 'loreD',
+    company: "lore'D",
     location: 'Kannur, Kerala'
   },
   {

@@ -47,10 +47,10 @@ export default function HomePage({ onSelectProject, onNavigate }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: [0.12, 0.23, 0.5, 1], delay: 0.25 }}
             >
-              <p className="hero-text">
-                I turn <span className="highlight">complex problems</span> into
-                intuitive digital experiences through thoughtful design,
-                experimentation, and curiosity.
+               <p className="hero-text">
+                I design <span className="highlight">strategic</span> digital experiences
+                that turn <span className="highlight">attention</span> into{' '}
+                <span className="highlight">action</span>.
               </p>
             </motion.div>
           </div>
