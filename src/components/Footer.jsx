@@ -98,26 +98,9 @@ export default function Footer({ onNavigate }) {
 
       {/* Footer Bottom Bar */}
       <div className="footer-bottom-bar">
-        <div>&copy;2026</div>
-        <div>
-          <a
-            href="https://framer.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}
-          >
-            Get template <ArrowUpRight size={12} />
-          </a>
+        <div>ajinas&copy;2026</div>
         </div>
-      </div>
-
-      <div className="framer-badge">
-        Create a free website with{' '}
-        <a href="https://www.framer.com" target="_blank" rel="noopener noreferrer">
-          Framer
-        </a>
-        , the website builder loved by startups, designers and agencies.
-      </div>
+         
     </footer>
   );
 }
