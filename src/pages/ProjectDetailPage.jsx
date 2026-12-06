@@ -10,8 +10,8 @@ import { projects } from '../data/projects';
 const caseStudies = {
   lored: {
     product: 'Corporate website',
-    role: 'UI/UX Designer & WordPress Developer — website design and implementation',
-    responsibilities: 'Website structure, Information architecture, UI design, Responsive design, WordPress development',
+    role: 'Product Designer & WordPress Developer',
+    responsibilities: 'UI UX design, Website structure, Information architecture, Responsive design, WordPress development',
     problem: {
       title: 'The company needed a clearer way to present what it does',
       paragraphs: [
@@ -45,7 +45,7 @@ const caseStudies = {
   vansale: {
     product: 'Field-sales management mobile app',
     role: 'Product Designer — end-to-end mobile app design',
-    responsibilities: 'User flows, Information architecture, Wireframing, UI design, Prototyping, Design system contribution',
+    responsibilities: 'UI UX design, User flows, Information architecture, Wireframing, Prototyping',
     problem: {
       title: 'Field-sales operations were spread across too many tasks',
       paragraphs: [
@@ -78,8 +78,8 @@ const caseStudies = {
 
   'adlore-academy': {
     product: 'Education and training website',
-    role: 'UI/UX Designer & WordPress Developer — website design and implementation',
-    responsibilities: 'Content structure, Information architecture, UI design, Program presentation, Responsive design, WordPress development',
+    role: 'UI/UX Designer & WordPress Developer',
+    responsibilities: 'UI UX design, Content structure, Information architecture, Course presentation, Responsive design, WordPress development',
     problem: {
       title: 'Prospective learners needed a clear picture of their options',
       paragraphs: [
@@ -112,8 +112,8 @@ const caseStudies = {
 
   pharmacon: {
     product: 'Ayurvedic healthcare e-commerce website',
-    role: 'UI/UX Designer & WordPress Developer — e-commerce design and implementation',
-    responsibilities: 'E-commerce structure, Product discovery, Category navigation, UI design, Responsive design, WooCommerce development',
+    role: 'UI/UX Designer & WordPress Developer',
+    responsibilities: ' UI UX design, E-commerce structure, Product discovery, Category navigation, Responsive design',
     problem: {
       title: 'Finding the right product needed to feel more straightforward',
       paragraphs: [
@@ -147,7 +147,7 @@ const caseStudies = {
   chikeys: {
     product: 'Food-ordering mobile app',
     role: 'Product Designer — end-to-end mobile app design',
-    responsibilities: 'User flows, Information architecture, Wireframing, UI design, Prototyping, Interaction design',
+    responsibilities: 'UI UX design, User flows, Information architecture, Wireframing, Prototyping',
     problem: {
       title: 'Ordering food should take fewer decisions, not more',
       paragraphs: [
@@ -180,8 +180,8 @@ const caseStudies = {
 
   'saree-frames': {
     product: 'Fashion e-commerce website',
-    role: 'UI/UX Designer & WordPress Developer — e-commerce design and implementation',
-    responsibilities: 'E-commerce structure, Product presentation, Navigation, UI design, Responsive design, WooCommerce development',
+    role: 'UI/UX Designer & WordPress Developer',
+    responsibilities: 'UI UX Design, E-commerce structure, Product presentation, Navigation, Responsive design',
     problem: {
       title: 'The products needed room to speak for themselves',
       paragraphs: [
@@ -214,8 +214,8 @@ const caseStudies = {
 
   'dr-damodharans-eye-care': {
     product: 'Healthcare clinic website',
-    role: 'UI/UX Designer & WordPress Developer — website design and implementation',
-    responsibilities: 'Information architecture, Patient-focused navigation, UI design, Responsive design, WordPress development, SEO structure',
+    role: 'UI/UX Designer & WordPress Developer',
+    responsibilities: 'UI UX design, Information architecture, Patient-focused navigation, Responsive design, WordPress development',
     problem: {
       title: 'Essential clinic information needed to be easier to find',
       paragraphs: [
