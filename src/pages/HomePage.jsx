@@ -36,7 +36,7 @@ export default function HomePage({ onSelectProject, onNavigate }) {
             >
               <p className="hero-text">
                 I'm a <span className="highlight">Product Designer</span> &{' '}
-                <span className="highlight">UI/UX Designer</span> based in{' '}
+                <span className="highlight">UI UX Designer</span> based in{' '}
                 <span className="highlight">Kerala, India</span>.
               </p>
             </motion.div>
@@ -84,7 +84,7 @@ export default function HomePage({ onSelectProject, onNavigate }) {
             >
               <h2 className="about-title">A little about me</h2>
               <p className="about-lead">
-                I'm Ajinas, a Product Designer and UI/UX Designer with 3 years
+                I'm Ajinas, a Product Designer and UI UX Designer with 3 years
                 of experience shaping digital experiences across mobile apps,
                 websites, and complex product workflows. I enjoy getting into
                 the details — understanding how people think, figuring out
