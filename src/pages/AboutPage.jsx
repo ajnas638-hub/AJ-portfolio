@@ -90,12 +90,11 @@ export default function AboutPage({ onNavigate }) {
             </div>
 
             <a
-              href={`${import.meta.env.BASE_URL}Ajinas-AP-Resume.pdf`}
-              download
-              className="cv-download-btn"
-            >
-              <Download size={14} /> Download my CV
-            </a>
+  href={`${import.meta.env.BASE_URL}images/Ajinas-AP-Resume.pdf`}
+  download="Ajinas-AP-Resume.pdf"
+>
+  Download CV
+</a>
           </motion.div>
 
           {/* Portrait Image */}
